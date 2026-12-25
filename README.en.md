@@ -1,5 +1,9 @@
 [简体中文](README.md) | **English**
 
+## FINAGENT · Period-to-period exception review
+
+On `/operations.html`, evaluate a batch, pin it, edit the current inputs and evaluate again. Compare by case-insensitive ID and export filtered metric changes as CSV. A missing row is not a resolution. Authenticated POST `/api/operations-review/movement` takes two evaluation inputs (baseline, current), re-evaluates both under the installed rules and never writes business data. Combined limit: 256 KiB, subject to parser limits. Baselines are held only in page memory.
+
 ## Functional update: Journal line balancing
 
 Checks journal lines using exact decimal arithmetic, one-sided nonzero amounts and two-decimal precision, returning balance totals without posting any entries. Available to signed-in users with editable inputs, explicit validation and JSON export. See [API, examples and limitations](docs/AI_BUSINESS_UPGRADE_20261023.md). No external model calls or automatic business changes. Existing license and contact details are retained.
